@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Anton&family=Boldonse&family=DynaPuff:wght@400..700&family=Oi&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+header{
+    display: flex;
+    height: 90px;
+    background-color: rgb(247, 211, 255);
+   
+}
+body{
+    background-color: #ecc3e7;
+}
+.header_info{
+    list-style: none;
+    display: flex;
+   gap: 30px;
+   margin-left: 100px;
+   margin-top:35px ;
+   font-family: Anton;
+   color: #3b3939;
+  
+}
+.header_logo{
+    width: 100px;
+    height: 40px;
+    margin-top: 26px;
+    margin-left: 60px;
+}
+.header_btn{
+    list-style: none;
+    display: flex;
+  
+}
+
+.title_header{
+    margin-left: 130px;
+    margin-top: 50px;
+    font-family:Boldonse;
+    font-size: 60px
+    
+}
+
+.linia{
+    height: 2px;
+    width: 1150px;
+    margin-left: 30px;
+    margin-top: 70px;
+    background-color: #e102bc;
+}
+
+.leap_title{
+    font-size: 30px;
+    font-family: Roboto Mono;
+    margin-top: 60px;
+   margin-left: 280px;
+}
+
+.leapyear_input{
+    padding-left:30px ;
+    font-weight: 500;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    height: 30px;
+   width: 160px;
+   margin-left:300px ;
+   margin-top: 50px;
+   border: #e102bc ;
+   border-radius: 15px;
+}
+.leapyear_answer{
+  margin-top: 56px;
+   margin-left: 150px;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.div_leap{
+    display: flex;
+}
