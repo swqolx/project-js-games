@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,79 +8,314 @@
     <link rel="stylesheet" href="style.css">
     <title>Games</title>
 </head>
+
 <body>
     <header>
-       <img class="header_logo" src="./img/Group 4.png" alt="logo">
-       <ul class="header_info">
-        <li>Interactive</li>
-       <li>Our team</li>
-       <li>Contacts</li>
-    </ul>
-    <ul class="header_btn">
-        <li><button type="checkbox"></button></li>
-        <li></li>
-    </ul>
+        <img class="header_logo" src="./img/Group 4.png" alt="logo">
+        <ul class="header_info">
+            <li>Interactive</li>
+            <li>Our team</li>
+            <li>Contacts</li>
+        </ul>
+        <ul class="header_btn">
+            <li><button class="btn-header" type="button"><img class="img-btn-header" src="./img/sun.png" alt=""></button></li>
+            <li class="txt-header">Welcome,<span class="span-header">User!</span></li>
+        </ul>
     </header>
 
-    <div>
-        <h1 class="title_header">Popular interactive games</h1>
+
+<div id="mainModal" class="modal">
+  <div class="modal-content">
+    <span class="close"><img src="./img/closebtn.png" alt=""></span>
+    <h2 class="modal-title">Welcome!</h2>
+    <p class="modal-txt">What is your name?</p>
+    <input placeholder="Enter your name..." class="input-header" type="text">
+    <button class="modal-btn" >save</button>
+  </div>
+</div>
+
+
+
+    <div class="all">
+        <div class="div-header-title">
+            <img id="img-title1" src="./img/cat-dino-removebg-preview.png" alt="">
+            <h1 class="title_header">Popular interactive games</h1>
+            <img id="img-title2" src="./img/cat-dino-removebg-preview.png" alt="">
+        </div>
+
+
+        <div class="linia"></div>
+
+
+        <section>
+
+            <p class="leap_title">Check in which one year you born</p>
+            <div class="div_leap"><input class="leapyear_input" type="text" placeholder="enter year you born">
+                <p class="leapyear_answer"></p>
+            </div>
+        </section>
+
+        <div class="linia"></div>
+
+        <section>
+
+
+
+            <p class="randomnum_title">Gues the number</p>
+            <div class="div_random"><input class="randomnum_input" type="text" placeholder="enter number">
+                <p class="randomnum_answer"></p>
+            </div>
+        </section>
+
+
+
+        <!-- canculator -->
+        <div class="linia"></div>
+        <div>
+            <p class="canculator_title">Canculator</p>
+            <div class="div_canculate">
+                <input class="firstnumber" type="text" placeholder="enter firs number">
+                <ul class="list_operators">
+                    <li class="operator"><button class="btn-operator">+</button></li>
+                    <li class="operator"><button class="btn-operator">-</button></li>
+                    <li class="operator"><button class="btn-operator">/</button></li>
+                    <li class="operator"><button class="btn-operator">*</button></li>
+                </ul>
+                <input class="secondnumber" type="text" placeholder="enter second number">
+                <img class="img_num" src="./img/equals.png" alt="">
+                <p class="result"></p>
+            </div>
+
+        </div>
+        <div class="linia"></div>
+
+
+
+<p class="ssp_title">Камінь - ножиці - папір</p>
+        <div class="ssp_all">
+           
+             <img class="stone" src="./img/Frame 127.png" alt="">
+             <img  class="scissors" src="./img/Frame 126.png" alt="">
+            <img class="paper" src="./img/Frame 128.png" alt="">
+
+             <div class="all_game">
+                <p>Рахунок:</p>
+                <p>Комп’ютер - <span class="computer">0</span> </p>
+                <p>Ви - <span class="user">0</span></p>
+            </div>
+         
+           
+        </div>
+           <p class="result_game"></p>
+            <p class="computer_answer"></p>
+
+
+
+
+
+        <!-- thebigeest number -->
+        <div class="linia"></div>
+        <p class="bigestnum-title">enter three numbers</p>
+<div class="bigestnum-game">
+        <input id="a" type="text" placeholder="first humber">
+        <input id="b" type="text" placeholder="second number">
+        <input id="c" type="text" placeholder="third number">
+        
+        </div>
+<p class="answer-bigestnum">the biggest number ===> <span class="span-bigestnum"></span></p>
     </div>
-   
 
 <div class="linia"></div>
-    <section>
-        <p class="leap_title">Check in which one year you born</p>
-        <div class="div_leap"><input class="leapyear_input" type="text" placeholder="enter year you born">
-        <p class="leapyear_answer"></p></div>
-    </section>
+    <!-- dino-google -->
+     <div class="dino-game">
+        <p class="dino-title">Google динозавр</p>
+    <img class="dino-backgrounde" src="./img/Sweet-background.jpg" alt="фон для гри динозавр">
     
+   <div class="dino-div"> 
+     <img class="dino-backgrounde" src="./img/Sweet-background.jpg" alt="фон для гри динозавр">
+    <img class="dino-characket" src="./img/cat-dino-removebg-preview.png" alt="персонаж">
+    <img class="dino-obstacle" src="./img/korivka-removebg-preview.png" alt="korivka">
+    </div>
+    
+    <button class="dino-btn">Грати!</button>
+     <div class="dinosaur-underline"></div>
+    </div>
 
-    <section>
-        <p>gues the number</p>
-        <input class="randomnum_input" type="text" placeholder="enter number">
-        <p class="randomnum_answer"></p>
-    </section>
+<!--our team-->
+<section class="team">
+    <p></p>
+    <ul class="team-arrows">
+       <li class="team-arrows-li1"><button class="team-arrows-li-style"><</button></li>
+       <li class="team-arrows-li2"><button class="team-arrows-li-style">></button></li>
+    </ul>
+    <ul class="team-imgs">
+        <li  class="team-imgs-position dog1">
+
+            <img class="team-imgs-img" src="./img/dogs/dog1.webp" alt="">      
+        </li>
+        <li  class="team-imgs-position dog2">
+            
+              <img class="team-imgs-img" src="./img/dogs/dog2.jpg" alt="">        
+        </li>
+        <li  class="team-imgs-position dog3">
+            
+            <img class="team-imgs-img" src="./img/dogs/dog3.jpg" alt="">
+        
+        </li>
+        <li  class="team-imgs-position dog4">
+            
+            <img class="team-imgs-img" src="./img/dogs/dog4.jpg" alt="">
+        
+        </li>
+        <li  class="team-imgs-position dog5">
+            
+            <img class="team-imgs-img" src="./img/dogs/dog5.jpg" alt="">
+        
+        </li>
+        <li  class="team-imgs-position dog6">
+            
+            <img class="team-imgs-img" src="./img/dogs/dog6.jpg" alt="">
+        
+        </li>
+
+        <li  class="team-imgs-position dog7">
+            
+            <img class="team-imgs-img" src="./img/dogs/dog7.jpg" alt="">
+        
+        </li>
+    </ul>
+   
+
+<ul class="team-names">
+  <li class="dog-name">Buddy</li>
+  <li class="dog-name">Charlie</li>
+  <li class="dog-name">Max</li>
+  <li class="dog-name">Rocky</li>
+  <li class="dog-name">Milo</li>
+  <li class="dog-name">Oscar</li>
+  <li class="dog-name">Teddy</li>
+</ul>
+
+<ul class="team-jobs">
+  <li class="team-job">Playful garden explorer</li>
+  <li class="team-job">Snack inspector</li>
+  <li class="team-job">Nap manager</li>
+  <li class="team-job">Ball chasing champion</li>
+  <li class="team-job">Cuddle specialist</li>
+  <li class="team-job">Doorbell supervisor</li>
+  <li class="team-job">Tiny security boss</li>
+</ul>
+    <ul class="team-orders">
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+        <li>
+            <div class="team-order"></div>
+        </li>
+    </ul>
+    <div class="team-underline"></div>
+</section>
 
 
-<!-- canculator -->
+
+
+
+
+    <!--scientists-->
     <div>
-        <input class="firstnumber" type="text" placeholder="enter firs number">
-        <ul>
-            <li class="operator"><button>+</button></li>
-            <li class="operator"><button>-</button></li>
-            <li class="operator"><button>/</button></li>
-            <li class="operator"><button>*</button></li>
+        <ul class="scientists_list">
+            <li class="scientist1">
+                <img id="img1" src="./img/scientists/Albert.jpg" alt="Albert Einshtein">
+               <span class="txt1"></span>
+            </li>
+            <li class="scientist">
+                <img id="img2" src="./img/scientists/Blodgett.jpg" alt="Blodgett">
+                <span class="txt2" ></span>
+            </li>
+            <li class="scientist">
+                <img id="img3" src="./img/scientists/Galileo.jpg" alt="Galileo">
+                 <span class="txt3"></span>
+            </li>
+            <li class="scientist">
+                <img id="img4" src="./img/scientists/Sarah E..jpg" alt="Sarah">
+                 <span class="txt4"></span>
+                <p id="4"></p>
+            </li>
+            <li class="scientist">
+                <img id="img5" src="./img/scientists/Max Planck.jpg" alt="">
+                 <span class="txt5"></span>
+                <p id="5"></p>
+            </li>
+            <li class="scientist">
+                <img id="img6" src="./img/scientists/Nicolaus.jpg" alt="">
+                 <span class="txt6"></span>
+                <p id="6"></p>
+            </li>
+            <li class="scientist">
+                <img id="img7" src="./img/scientists/Lovelace.jpg" alt="">
+                 <span class="txt7"></span>
+                <p id="7"></p>
+            </li>
+            <li class="scientist">
+                <img id="img8" src="./img/scientists/MArie.jpg" alt="">
+                 <span class="txt8"></span>
+                <p id="8"></p>
+            </li>
+            <li class="scientist">
+                <img id="img9" src="./img/scientists/Johannes.jpg" alt="">
+                <span class="txt9"></span>
+                <p id="9"></p>
+            </li>
+            <li class="scientist">
+                <img id="img10" src="./img/scientists/Isaac.jpg" alt="">
+                <span class="txt10"></span>
+                <p id="10"></p>
+            </li>
+            <li class="scientist">
+                <img id="img11" src="./img/scientists/Lise.jpg" alt="">
+                <span class="txt11"></span>
+                <p id="11"></p>
+            </li>
+            <li class="scientist">
+                <img id="img12" src="./img/scientists/Hammarström.jpg" alt="">
+                <span class="txt12"></span>
+                <p id="12"></p>
+            </li>
         </ul>
-        <input class="secondnumber" type="text" placeholder="enter second number">
-        <img class="img_num" src="./img/equals.png" alt="">
     </div>
-    <p class="result"></p>
-
-
-    <div>
-        <p>Камінь - ножиці - папір</p>
-        <button class="stone">stone</button>
-        <button class="scissors">scissors</button>
-        <button class="paper">paper</button>
-        <p class="result_game"></p>
-         <p class="computer_answer"></p>
-          
-         <div>
-            <p>Рахунок:</p>
-            <p>Комп’ютер - <span class="computer">0</span> </p>
-            <p>Ви - <span class="user">0</span></p>
-         </div>
+    <div class="div-btn-scientists">
+        <button class="btn1">Знайти рік народження Albert Einshtein</button>
+        <button class="btn2">who born in 19st</button>
+        <button class="btn3">Видалити всіх вчених, ім’я яких починається на “А”</button>
+        <button class="btn4">Знайти вчених, прізвища яких починаються на на літеру “С” </button>
+        <button class="btn5">Відсортувати вчених за алфавітом</button>
+        <button class="btn6"> Відсортувати вчених за кількістю прожитих років</button>
+        <button class="btn7">Знайти вчених, в яких співпадають перші літери імені і прізвища</button>
+        <button class="btn8">Знайти вченого, який прожив найдовше і вченого, який прожив найменше</button>
+        <button class="btn9">Знайти вченого, який народився найпізніше</button>
+    
     </div>
+    
+<footer>
 
-    <!-- thebigeest number -->
+</footer>
 
-<p>enter three numbers</p>
-
-<input type="text" placeholder="first humber">
-  <input type="text" placeholder="second number">
-  <input type="text" placeholder="third number">
-  <p>the biggest number ===></p>
-
-     <script src="./script.js"></script>
+    <script src="./script.js"></script>
 </body>
+
 </html>
