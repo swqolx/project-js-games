@@ -81,9 +81,12 @@
 }
 .dark-theme{
     background-color: #3b3939;
-    color: #b7308e;
-}
+    color: #dc8cc4;
 
+}
+.dark-theme h2{
+  background-color: #474747;
+}
 
 header{
     display: flex;
@@ -420,10 +423,10 @@ height: 20px;
 
 .dino-obstacle {
   position: absolute;
-  width: 75px;
-  height: 45px;
+  width: 57px;
+  height: 37px;
   left: 760px;
-  top: 175px;
+  top: 185px;
   z-index: 2;
 }
 
@@ -746,4 +749,81 @@ height: 20px;
   line-height: 54px;
   text-align: center;
   transition: left 0.45s ease, top 0.45s ease, transform 0.45s ease;
+}
+
+
+
+.footer{
+    background-color: #ffd7f2;
+    height: 200px;
+    display: flex;
+}
+
+.footer-logo{
+    width: 120px;
+    height: 60px;
+    margin-top: 80px;
+    margin-left: 130px;
+}
+.list-footer{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 70px;
+    margin-left: 150px;
+}
+
+
+.input-footer{
+       padding-left: 20px;
+    font-weight: 500;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    height: 30px;
+   width: 160px;
+   margin-left:10px ;
+   border: #e102bc ;
+   border-radius: 15px;
+   margin-top: 85px;
+}
+.btn-footer{
+    margin-top: 85px;
+  padding: 5px 14px;
+  border: 2px solid #b85d9c;
+  border-radius: 14px;
+  background-color: #ffffff;
+  color: #3b2638;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer; 
+margin-left: 30px;
+}
+.sub-footer{
+    display: flex;
+    margin-left: 90px;
+}
+.dark-theme input{
+color: #b7308e;
+background-color: #383838;
+border: 3px solid #e7a3d9;
+}
+
+
+#footerModal{
+ position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #e09bcd;
+  width: 400px;
+  height: 190px;
+  display: none; 
+  border-radius: 20px;
+  
+}
+
+.close-btn-footer{
+  width: 10px;
+  height: 10px;
+}
+.footer-modal-title{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
